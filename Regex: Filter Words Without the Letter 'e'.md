@@ -14,7 +14,28 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
-Add code here
+```
+import re
+
+# Initialize an empty list l1 to store results
+l1 = []
+
+# Define a list of words
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+
+# Iterate through each word in the list
+for i in items:
+    # Check if the word contains the letter 'e'
+    if not re.search(r"e", i):
+        l1.append(i)
+
+# Print the final filtered list
+print("Words without 'e':", l1)
+```
 ## Output
+```
+Words without 'e': ['goal', 'sit']
+```
 
 ## Result
+Thus a Python program has been created that filters out and returns all elements from a list **that do not contain the letter `'e'`**, using **regular expressions (regex)**.
